@@ -3065,6 +3065,17 @@
 				)
 			)
 		)
+		(property "LCSC" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "7e13b42b-0c13-4fbe-a813-5708f74e828f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/ab055685-5c0f-49bd-a4e2-ef9c710961a7")
 		(sheetname "/")
 		(sheetfile "EXACT_CARBON_V1.kicad_sch")
@@ -6537,7 +6548,7 @@
 		(uuid "d9ec9602-726c-46f6-9c2d-ee1a21e38018")
 		(at 155.821037 71.144627)
 		(property "Reference" "E1"
-			(at 3.996561 -8.4 0)
+			(at 9.343177 -1.894627 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "23ee0d2f-1167-40fc-8e45-5e1cbd6fa47f")

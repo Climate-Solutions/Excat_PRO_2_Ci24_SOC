@@ -9326,7 +9326,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCB_Trace_Antenna:PCB_Trace"
+		(property "Footprint" "PCB_Trace_Antenna:PCB_Trace_2.4GHz_Tunned"
 			(at 170.18 20.32 0)
 			(hide yes)
 			(show_name no)

@@ -21,7 +21,7 @@ Hall Switch,U4,HAL2041SO,C22400320,1
 ~,U5,SOP-8_3.9x4.9mm_P1.27mm,C2928800,1
 ~,Q1,DMG3415U,C56307858,1
 Conn_01x04_Pin,J1,PinHeader_1x04_P2.00mm_Vertical,,1
-C9900314053,U1,TSSOP-20_4.4x6.5mm_P0.65mm,,1
+C7469098,U1,TSSOP-20_4.4x6.5mm_P0.65mm,,1
 Battery_Cell,BT1,CR2,,1
-~,E1,PCB_Trace,,1
+~,E1,PCB_Trace_2.4GHz_Tunned,,1
 TestPoint,TP1,TestPoint_Pad_D1.0mm,,1

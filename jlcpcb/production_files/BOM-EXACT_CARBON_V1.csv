@@ -15,13 +15,13 @@ Comment,Designator,Footprint,LCSC,Quantity
 3.6pF,C9,C_0402_1005Metric_Pad0.74x0.62mm_HandSolder,C326945,1
 3nH,L1,L_0402_1005Metric_Pad0.77x0.64mm_HandSolder,C963982,1
 8pF,"C14,C15",C_0402_1005Metric_Pad0.74x0.62mm_HandSolder,C130118,2
-C7469098,U1,TSSOP-20_4.4x6.5mm_P0.65mm,C7469098,1
 Crystal,Y2,Crystal_SMD_EuroQuartz_EQ161-2Pin_3.2x1.5mm,C95361,1
 Hall Switch,U4,HAL2041SO,C22400320,1
 ~,U3,Ci24r1,C2909832,1
 ~,U5,SOP-8_3.9x4.9mm_P1.27mm,C2928800,1
 ~,Q1,DMG3415U,C56307858,1
 Conn_01x04_Pin,J1,PinHeader_1x04_P2.00mm_Vertical,,1
+C9900314053,U1,TSSOP-20_4.4x6.5mm_P0.65mm,,1
 Battery_Cell,BT1,CR2,,1
 ~,E1,PCB_Trace,,1
 TestPoint,TP1,TestPoint_Pad_D1.0mm,,1

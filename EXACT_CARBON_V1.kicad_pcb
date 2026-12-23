@@ -7766,7 +7766,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C5360474"
+		(property "LCSC" "C5263832"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)

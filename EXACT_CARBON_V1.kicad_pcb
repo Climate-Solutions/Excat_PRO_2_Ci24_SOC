@@ -2851,7 +2851,7 @@
 				)
 			)
 		)
-		(property "Value" "C7469098"
+		(property "Value" "PY32F002BF15P7TU"
 			(at 0 4.2 90)
 			(layer "F.Fab")
 			(uuid "b30ae911-1486-401a-9e05-96afefa15ced")
@@ -2874,7 +2874,7 @@
 				)
 			)
 		)
-		(property "Description" "TSSOP-20 Microcontrollers (MCU/MPU/SOC) ROHS"
+		(property "Description" "PY32F002BF15P7TU, 32-bit ARM Cortex-M0+ MCU, TSSOP-20, -40~105°C grade"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -2886,7 +2886,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C7469098"
+		(property "LCSC" "C9900314053"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)

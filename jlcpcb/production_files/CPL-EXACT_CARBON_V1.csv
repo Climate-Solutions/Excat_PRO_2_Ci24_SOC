@@ -1,5 +1,5 @@
 Designator,Val,Package,Mid X,Mid Y,Rotation,Layer
-BT1,Battery_Cell,CR2,164.104655,-80.077455,-132.0,top
+BT1,Battery_Cell,CR2,164.160391,-80.02727,-132.0,top
 C1,0.1uF,C_0402_1005Metric_Pad0.74x0.62mm_HandSolder,171.164214,-77.25,0.0,top
 C10,10nF,C_0402_1005Metric_Pad0.74x0.62mm_HandSolder,157.769214,-75.6925,0.0,top
 C12,1nF,C_0402_1005Metric_Pad0.74x0.62mm_HandSolder,157.769214,-76.6625,0.0,top

@@ -2440,7 +2440,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C412890"
+		(property "LCSC" "C25086"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -5358,6 +5358,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C53133025"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "8a6555f3-dd5c-4d67-a20d-5a7b6a083ade")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/07cdf7dd-43aa-413d-8ac5-d4b074caec39")
 		(sheetname "/")
@@ -5618,7 +5629,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15525"
+		(property "LCSC" "C6119766"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -6066,6 +6077,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C53133025"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "7b44a2f6-eb49-4503-a41b-0a948ef91b8e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/9f8160e3-ed8f-4fe4-83c9-de2fc1be9aef")
 		(sheetname "/")
@@ -6224,6 +6246,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C53133025"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "9fc4a3b4-2e02-4679-98a6-22ca988fe49f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/82dff268-7f10-491b-a6f8-be15c082eb72")
 		(sheetname "/")
@@ -6379,6 +6412,17 @@
 				(font
 					(size 1 1)
 					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C53133025"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "7d47c8e9-c93f-487c-8ddd-2ae5c358ddd5")
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -6915,6 +6959,17 @@
 				(font
 					(size 1 1)
 					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C53133025"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "3bc9e9ee-216d-458a-8fc4-4934d68a3752")
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -7764,7 +7819,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C2928800"
+		(property "LCSC" "C5360474"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
